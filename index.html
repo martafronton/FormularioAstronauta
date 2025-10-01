@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./estilos/estilos.css">
+    
+
+    <title>Formulario Astronautas</title>
+</head>
+<body>
+    <form>
+        <h1>Formularios: Astronautas</h1>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" placeholder="Introduce tu nombre" required minlength="3">
+        <br><br>
+        <label for="correo">Correo de contacto</label>
+        <input type="email" id="correo" placeholder="user@gmail.com" required>
+        <br><br>
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" name="password" 
+        placeholder="Escribe tu contraseña"
+        pattern="^(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[@$!%?&])[A-Za-z\d@$!%?&]{8,}$"
+        title="Debe contener al menos 8 caracteres, una mayúscula, una minúscula, un número y un símbolo (@$!%?&)"
+        required>
+        <br>
+        <small>Debe contener al menos 8 caracteres, una mayúscula, un número y un símbolo especial (@$!%?&).</small>
+
+        <br><br>
+        <label for="edad">Edad</label>
+        <input type="number" id="edad" placeholder="Introduce tu edad" min="25" max="50" required>
+        <br><br>
+        <label for="especialidades">Especialización:</label>
+        <div class="especialidades">
+            <label><input type="radio" name="especialidad" value="Piloto" required> Piloto</label>
+            <label><input type="radio" name="especialidad" value="Ingeniero">Ingeniero</label>
+            <label><input type="radio" name="especialidad" value="Medico">Médico</label>
+            <label><input type="radio" name="especialidad" value="Cientifico">Científico</label>
+        </div>
+        <br><br>
+        <label for="planeta">Planeta de origen:</label>
+        <select id="planeta" name="planeta" required>
+            <option value="" disabled selected>Selecciona un planeta</option>
+            <option value="Tierra">Tierra</option>
+            <option value="Marte">Marte</option>
+            <option value="Otro">Otro</option>
+          </select>
+        <br><br>
+        <label for="fecha">Fechas de disponibilidad para despegar</label>
+        <input id="fecha" type="date" min="" required>
+        <br><br>
+        <label for="condicion">Nivel de condición física</label>
+        <input type="number" id="condicion" placeholder="Introduce tu nivel de condición física" min="7" max="10" required>
+        <br><br>
+        <label for="expediente">Expediente médico</label>
+        <input type="file" name="archivo" accept=".pdf" required>
+        <br><br>
+        <label for="comentarios">Comentarios Adicionales:</label>
+        <textarea id="comentarios" minlength="10"></textarea>
+        <br><br>
+        <input type="checkbox" id="acepto" required>
+        <label for="acepto">Acepto los riesgos de la misión</label>
+        <input type="submit" name="Enviar">
+    </form>
+    <script src="./js/script.js"></script>
+</body>
+</html>
