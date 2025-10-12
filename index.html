@@ -9,10 +9,10 @@
     <title>Formulario Astronautas</title>
 </head>
 <body>
-    <form>
+    <form id="formAstronautas">
         <h1>Misión Marte 2030</h1>
         <label for="nombre">Nombre</label>
-        <input type="text" id="nombre" placeholder="Introduce tu nombre" required minlength="3">
+        <input type="text" id="nombre" placeholder="Introduce tu nombre" required minlength="3" required>
         <br><br>
         <label for="correo">Correo de contacto</label>
         <input type="email" id="correo" placeholder="user@gmail.com" required>
@@ -49,8 +49,9 @@
         <label for="fecha">Fechas de disponibilidad para despegar</label>
         <input id="fecha" type="date" min="" required>
         <br><br>
-        <label for="condicion">Nivel de condición física</label>
-        <input type="number" id="condicion" placeholder="Introduce tu nivel de condición física" min="7" max="10" required>
+        <label for="condicion">Nivel de condición física: <output id="valorCondicion">7</output></label>
+        <input type="range" id="condicion" name="condicion" min="7" max="10" step="1" value="7"
+        oninput="valorCondicion.value = this.value" required>
         <br><br>
         <label for="expediente">Expediente médico</label>
         <input type="file" name="archivo" accept=".pdf" required>
